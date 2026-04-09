@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un regalo para ti mi vida</title>
+    <style>
+        body { 
+            background-color: #ffafcc; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 100vh; 
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+        }
+        .card { 
+            background: white; 
+            padding: 40px; 
+            border-radius: 30px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); 
+            text-align: center; 
+            max-width: 300px;
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: scale(1.05); }
+        h1 { color: #ff5c8a; font-size: 24px; }
+        p { color: #666; line-height: 1.6; }
+        .heart { 
+            color: #ff5c8a; 
+            font-size: 60px; 
+            margin-bottom: 10px;
+            animation: pulse 1.5s infinite; 
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+        .button {
+            background-color: #ff5c8a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>¡Hola corazon!</h1>
+        <p>Hice este pequeño programa para recordarte lo especial que eres para mi, mi amor hermoso, se que aveces no me tienes paciencia pero quiero decirte que te amo muchisimo con todo mi ser y corazon, muchas gracias por todo lo que me das en mi dia a dia y por estar conmigo. Te amo mucho Tomi.</p>
+        <button class="button" onclick="mostrarMensaje()">Hacé click acá</button>
+    </div>
+
+    <script>
+        function mostrarMensaje() {
+            alert("¡eres la mejor! Espero que te guste este detalle programado por mi amorcito. ❤️");
+        }
+    </script>
+</body>
+</html>
